@@ -1,0 +1,5 @@
+
+
+C:\Users\Richi>cd C:\Users\Richi\Desktop\Photo Tony software\matrix\python
+
+C:\Users\Richi\Desktop\Photo Tony software\matrix\python>pyinstaller --onefile photo-Matrix.py
